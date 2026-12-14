@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/bento/header.png" width="100%" alt="Kean Caballero. Open to OJT / internship. BSIT student, full-stack developer. I build web apps and ESP32 devices, from the database to the hardware." />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento/header-dark.png" /><img src="./assets/bento/header.png" width="100%" alt="Kean Caballero. Open to OJT / internship. BSIT student, full-stack developer. I build web apps and ESP32 devices, from the database to the hardware." /></picture>
 
 <a href="mailto:keancaballero147@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento/btn-email-dark.png" /><img src="./assets/bento/btn-email.png" width="170" alt="Email me" /></picture></a>
 <a href="https://www.linkedin.com/in/kean-caballero-461548456/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento/btn-linkedin-dark.png" /><img src="./assets/bento/btn-linkedin.png" width="170" alt="LinkedIn" /></picture></a>
