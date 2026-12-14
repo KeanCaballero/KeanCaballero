@@ -35,7 +35,7 @@ I use AI assistants like ChatGPT and Claude to learn and explore approaches, and
 
 A capstone platform that connects patients, doctors, and administrators through structured recovery workflows: treatment plans, progress monitoring, medication tracking, appointments, reminders, and AI-assisted recovery guidance.
 
-**Role:** Lead programmer & system analyst · super admin
+**Role:** Lead programmer & system analyst · super admin<br />
 **Stack:** React · TypeScript · Supabase · PostgreSQL · Gemini · Vercel
 
 [Live app](https://recoverease-web.vercel.app) · [Source code](https://github.com/recovereasedev/RecoverEase)
@@ -51,7 +51,7 @@ A mobile-first PWA for my pickleball group: live side-out scoring, shared court 
 - **PickleRank:** a custom rating system with stats, rating charts, head-to-head records, and best duos
 - **Tournaments:** round robin, single elimination, or pools into a bracket, with auto-pairing, seeding, and court calling
 - **Works offline:** changes made without signal are saved on the phone and sync when it's back, plus push alerts for your turn
-
+<br />
 **Stack:** React 19 · TypeScript · Vite · Tailwind CSS · Supabase (Postgres, Auth, Edge Functions) · Dexie (IndexedDB) · PWA · Vitest · Playwright
 
 [Live app](https://pickle-hq.vercel.app) · [Source code](https://github.com/KeanCaballero/pickle)
@@ -64,14 +64,7 @@ A mobile-first PWA for my pickleball group: live side-out scoring, shared court 
 
 An animated desktop companion that talks with you by voice, runs mood check-ins, offers motivational support, and guides breathing exercises on its own screen.
 
-```mermaid
-flowchart LR
-    A[INMP441 mic] --> B[ESP32-S3]
-    B -->|Wi-Fi + MQTT| C[Cloud AI<br/>speech · chat · TTS]
-    C -->|MQTT| B
-    B --> D[MAX98357A amp + speaker]
-    B --> E[ST7789 TFT<br/>animated face]
-```
+**How it works:** microphone → ESP32-S3 → Wi-Fi/MQTT → cloud AI (speech, chat, TTS) → speaker + animated face on the TFT
 
 | Component | Purpose |
 |:--|:--|
@@ -81,7 +74,7 @@ flowchart LR
 | 2.4" ST7789 TFT (320×240) | Animated face, mood expressions, breathing guides |
 | Wi-Fi + MQTT | Talks to cloud AI services for speech, conversation, and text-to-speech |
 
-**Role:** Programmer on a school team project
+**Role:** Programmer on a school team project<br />
 **Stack:** ESP32-S3 · ESP-IDF · C++ · I2S audio · MQTT · Cloud AI APIs
 
 Built on a fork of the open-source [XiaoZhi ESP32](https://github.com/78/xiaozhi-esp32) AI chatbot firmware.
