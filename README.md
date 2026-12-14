@@ -51,7 +51,7 @@ A mobile-first PWA for my pickleball group: live side-out scoring, shared court 
 - **PickleRank:** a custom rating system with stats, rating charts, head-to-head records, and best duos
 - **Tournaments:** round robin, single elimination, or pools into a bracket, with auto-pairing, seeding, and court calling
 - **Works offline:** changes made without signal are saved on the phone and sync when it's back, plus push alerts for your turn
-<br />
+
 **Stack:** React 19 · TypeScript · Vite · Tailwind CSS · Supabase (Postgres, Auth, Edge Functions) · Dexie (IndexedDB) · PWA · Vitest · Playwright
 
 [Live app](https://pickle-hq.vercel.app) · [Source code](https://github.com/KeanCaballero/pickle)
